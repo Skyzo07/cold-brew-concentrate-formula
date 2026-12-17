@@ -1,7 +1,7 @@
 import os
 
 PARTS = [
-    "Sift dust from 100g coarse coffee (breadcrumb size); ",
+    "Sift dust from 100g coarse coffee (breadcrumbs); ",
     "add 800g cold filtered water (1:8), jar. ",
     "Stir 10s, cover, steep 16h room temp. ",
     "Paper-strain, never squeeze. ",
